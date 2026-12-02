@@ -29,3 +29,57 @@ h1 {
 .intro {
   margin: 2rem 0 0;
 }
+
+.sections {
+  margin-block-start: 2.75rem;
+}
+
+.sections details {
+  border-block-end: 1px solid #dcd8ce;
+}
+
+.sections summary {
+  display: block;
+  padding-block: .625rem;
+  color: #6e6a62;
+  font-size: .9375rem;
+  cursor: pointer;
+}
+
+.sections summary::-webkit-details-marker {
+  display: none;
+}
+
+.sections summary:hover {
+  color: var(--ink);
+}
+
+.sections summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.section-content {
+  min-block-size: 2.5rem;
+  padding-block-end: .75rem;
+}
+
+@supports (interpolate-size: allow-keywords) and selector(::details-content) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sections details::details-content {
+      interpolate-size: allow-keywords;
+      block-size: 0;
+      overflow: clip;
+      opacity: 0;
+      transition:
+        block-size 450ms cubic-bezier(.25, .1, .25, 1),
+        opacity 380ms ease-in-out,
+        content-visibility 450ms allow-discrete;
+    }
+
+    .sections details[open]::details-content {
+      block-size: auto;
+      opacity: 1;
+    }
+  }
+}
