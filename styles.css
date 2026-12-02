@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light;
+  --paper: #f1efe8;
+  --ink: #24231f;
+  font-family: "Inter", system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  min-block-size: 100vh;
+  margin: 0;
+  background: var(--paper) linear-gradient(to bottom, transparent 62%, #faf9f6);
+  color: var(--ink);
+  font-size: 1.0625rem;
+}
+
+.page {
+  max-inline-size: 34rem;
+  margin-inline: auto;
+  padding: clamp(2.5rem, 6vw, 4.25rem) 1.25rem 4rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 500;
+}
+
+.intro {
+  margin: 2rem 0 0;
+}
