@@ -7,9 +7,9 @@
 :root {
   color-scheme: light;
   --paper: #f1efe8;
-  --ink: #24231f;
+  --ink: #57544e;
   --fade: #faf9f6;
-  --muted: #6e6a62;
+  --muted: #716d65;
   --rule: #dcd8ce;
   --theme-transition: 480ms cubic-bezier(.25, .1, .25, 1);
   font-family: "Inter", system-ui, sans-serif;
@@ -19,9 +19,9 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #1d1c19;
-  --ink: #eeebe3;
+  --ink: #d9d7d1;
   --fade: #161513;
-  --muted: #aaa59b;
+  --muted: #aaa8a1;
   --rule: #3b3933;
 }
 
@@ -196,4 +196,52 @@ h1 {
   .page {
     position: relative;
   }
+}
+
+.section-content a {
+  color: inherit;
+  text-decoration-color: var(--muted);
+  text-underline-offset: .2em;
+}
+
+.section-content p {
+  margin: 0;
+}
+
+.section-content p + p {
+  margin-block-start: .75rem;
+}
+
+.section-content strong {
+  font-weight: 500;
+}
+
+.section-content {
+  font-size: .8125rem;
+}
+
+.entry-meta {
+  display: block;
+  color: var(--muted);
+  font-size: .75rem;
+}
+
+.project-links {
+  white-space: nowrap;
+}
+
+.section-content .project-link {
+  padding-inline: .2rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.section-content .project-link:hover {
+  color: var(--ink);
+}
+
+.project-link svg {
+  inline-size: .875rem;
+  block-size: .875rem;
+  vertical-align: -.2em;
 }
