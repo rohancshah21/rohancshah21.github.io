@@ -245,3 +245,38 @@ h1 {
   block-size: .875rem;
   vertical-align: -.2em;
 }
+
+.contact-links {
+  display: flex;
+  gap: .125rem;
+  margin-block-start: 1.25rem;
+  margin-inline-start: -.375rem;
+}
+
+.contact-links a {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  color: var(--muted);
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  color: #24231f;
+}
+
+[data-theme="dark"] .contact-links a:is(:hover, :focus-visible) {
+  color: #f4f1ea;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .contact-links a {
+    transition: color 160ms ease-out;
+  }
+}
+
+.contact-links svg {
+  inline-size: 1rem;
+  block-size: 1rem;
+}

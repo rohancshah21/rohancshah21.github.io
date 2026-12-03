@@ -64,57 +64,75 @@
 </head>
 <body>
   <canvas class="cursor-color" aria-hidden="true"></canvas>
-  <main class="page">
-    <header class="site-header">
-      <h1>Rohan C. Shah</h1>
-      <button class="theme-toggle" type="button" hidden>
-        <svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24">
-          <path d="M20.5 14a8.7 8.7 0 0 1-10.5-10.5A8.7 8.7 0 1 0 20.5 14Z"/>
-        </svg>
-        <svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24">
-          <circle cx="12" cy="12" r="4"/>
-          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/>
-        </svg>
-      </button>
-    </header>
-    <p class="intro">Hi, I’m Rohan.</p>
+  <div class="page">
+    <main>
+      <header class="site-header">
+        <h1>Rohan C. Shah</h1>
+        <button class="theme-toggle" type="button" hidden>
+          <svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M20.5 14a8.7 8.7 0 0 1-10.5-10.5A8.7 8.7 0 1 0 20.5 14Z"/>
+          </svg>
+          <svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/>
+          </svg>
+        </button>
+      </header>
+      <p class="intro">Hi, I’m Rohan.</p>
 
-    <div class="sections">
-      <details>
-        <summary>Work experience</summary>
-        <div class="section-content">
-          <p><strong>Meta</strong> · AI, data, and privacy infrastructure. Former Marketplace growth intern.
-            <small class="entry-meta">2025–present · New York, NY</small>
-          </p>
-          <p><strong>Trillium Trading</strong> · Low-latency C++ analytics for options trading.
-            <small class="entry-meta">Summer 2023 · New York, NY</small>
-          </p>
-          <p><strong>Fidelity Investments</strong> · Full-stack tools for fixed income data orchestration.
-            <small class="entry-meta">Summer 2022 · Boston, MA</small>
-          </p>
-        </div>
-      </details>
-      <details>
-        <summary>Projects</summary>
-        <div class="section-content">
-          <p><strong>OpenRemediate</strong> · CLI for generating open-source patches.
-            <a class="project-link" href="https://github.com/rohancshah21/OpenRemediate/tree/main" aria-label="OpenRemediate on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.16-.89-1.16-.73-.5.06-.49.06-.49.8.06 1.23.82 1.23.82.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.93.08 2.13.51.56.82 1.28.82 2.15 0 3.08-1.87 3.75-3.66 3.95.29.25.55.74.55 1.49v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg></a>
-          </p>
-          <p><strong>Premier Markets</strong> · Premier League sportsbook with real-time odds.</p>
-          <p><strong>AWS Options Trading Bot</strong> · Serverless long-straddle options bot.</p>
-          <p><strong>Hurst Strategy</strong> · Return optimization via momentum and mean reversion.
-            <span class="project-links"><a class="project-link" href="https://github.com/rohancshah21/hurst-strategy" aria-label="Hurst Strategy on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.16-.89-1.16-.73-.5.06-.49.06-.49.8.06 1.23.82 1.23.82.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.93.08 2.13.51.56.82 1.28.82 2.15 0 3.08-1.87 3.75-3.66 3.95.29.25.55.74.55 1.49v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg></a>
-            <a class="project-link" href="https://arxiv.org/abs/2205.11122" aria-label="Hurst Strategy paper on arXiv"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4zM9 1.5v3h3M6 8h4M6 10.5h4" fill="none" stroke="currentColor" stroke-linejoin="round"/></svg></a></span>
-          </p>
-        </div>
-      </details>
-      <details>
-        <summary>Interests</summary>
-        <div class="section-content">
-          <!-- Add interests here. -->
-        </div>
-      </details>
-    </div>
-  </main>
+      <div class="sections">
+        <details>
+          <summary>Work experience</summary>
+          <div class="section-content">
+            <p><strong>Meta</strong> · AI, data, and privacy infrastructure. Former Marketplace growth intern.
+              <small class="entry-meta">2025–present · New York, NY</small>
+            </p>
+            <p><strong>Trillium Trading</strong> · Low-latency C++ analytics for options trading.
+              <small class="entry-meta">Summer 2023 · New York, NY</small>
+            </p>
+            <p><strong>Fidelity Investments</strong> · Full-stack tools for fixed income data orchestration.
+              <small class="entry-meta">Summer 2022 · Boston, MA</small>
+            </p>
+          </div>
+        </details>
+        <details>
+          <summary>Projects</summary>
+          <div class="section-content">
+            <p><strong>OpenRemediate</strong> · CLI for generating open-source patches.
+              <a target="_blank" rel="noopener noreferrer" class="project-link" href="https://github.com/rohancshah21/OpenRemediate/tree/main" aria-label="OpenRemediate on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.16-.89-1.16-.73-.5.06-.49.06-.49.8.06 1.23.82 1.23.82.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.93.08 2.13.51.56.82 1.28.82 2.15 0 3.08-1.87 3.75-3.66 3.95.29.25.55.74.55 1.49v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg></a>
+            </p>
+            <p><strong>Premier Markets</strong> · Premier League sportsbook with real-time odds.</p>
+            <p><strong>AWS Options Trading Bot</strong> · Serverless long-straddle options bot.</p>
+            <p><strong>Hurst Strategy</strong> · Return optimization via momentum and mean reversion.
+              <span class="project-links"><a target="_blank" rel="noopener noreferrer" class="project-link" href="https://github.com/rohancshah21/hurst-strategy" aria-label="Hurst Strategy on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.16-.89-1.16-.73-.5.06-.49.06-.49.8.06 1.23.82 1.23.82.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.93.08 2.13.51.56.82 1.28.82 2.15 0 3.08-1.87 3.75-3.66 3.95.29.25.55.74.55 1.49v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg></a>
+              <a target="_blank" rel="noopener noreferrer" class="project-link" href="https://arxiv.org/abs/2205.11122" aria-label="Hurst Strategy paper on arXiv"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4zM9 1.5v3h3M6 8h4M6 10.5h4" fill="none" stroke="currentColor" stroke-linejoin="round"/></svg></a></span>
+            </p>
+          </div>
+        </details>
+        <details>
+          <summary>Interests</summary>
+          <div class="section-content">
+            <!-- Add interests here. -->
+          </div>
+        </details>
+      </div>
+    </main>
+    <footer class="contact-links" aria-label="Contact">
+      <a href="mailto:rohancshah21@gmail.com" aria-label="Email Rohan">
+        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round">
+          <rect x="1.5" y="3" width="13" height="10" rx="1"/>
+          <path d="m2 4 6 5 6-5"/>
+        </svg>
+      </a>
+      <a target="_blank" rel="noopener noreferrer" href="https://github.com/rohancshah21" aria-label="Rohan on GitHub">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.16-.89-1.16-.73-.5.06-.49.06-.49.8.06 1.23.82 1.23.82.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.13 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.93.08 2.13.51.56.82 1.28.82 2.15 0 3.08-1.87 3.75-3.66 3.95.29.25.55.74.55 1.49v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+      </a>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/rohan-c-shah/" aria-label="Rohan on LinkedIn">
+        <svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor">
+          <path d="M2 0h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Zm.75 6v7.25h2.3V6H2.75Zm1.15-3.5a1.32 1.32 0 1 0 0 2.64 1.32 1.32 0 0 0 0-2.64ZM6.6 6v7.25h2.3V9.6c0-.97.18-1.9 1.38-1.9 1.18 0 1.2 1.1 1.2 1.96v3.59h2.3V9.24c0-1.97-.42-3.48-2.72-3.48-1.1 0-1.83.6-2.13 1.17H8.9V6H6.6Z" fill-rule="evenodd"/>
+        </svg>
+      </a>
+    </footer>
+  </div>
 </body>
 </html>
