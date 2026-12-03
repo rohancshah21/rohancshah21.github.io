@@ -178,3 +178,22 @@ h1 {
     transition: opacity var(--theme-transition);
   }
 }
+
+.cursor-color {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) and (any-hover: hover) {
+  .cursor-color {
+    display: block;
+    position: fixed;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    pointer-events: none;
+  }
+
+  .page {
+    position: relative;
+  }
+}
