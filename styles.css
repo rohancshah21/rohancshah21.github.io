@@ -7,6 +7,9 @@
 :root {
   color-scheme: light;
   --paper: #f1efe8;
+  --card: #fbf7ee;
+  --card-border: #e8e4db;
+  --card-shadow: 0 2px 5px #24231f08, 0 12px 32px #24231f10;
   --ink: #57544e;
   --fade: #faf9f6;
   --muted: #716d65;
@@ -19,6 +22,9 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #1d1c19;
+  --card: #2b2720;
+  --card-border: #3b3933;
+  --card-shadow: 0 2px 5px #0003, 0 12px 32px #0004;
   --ink: #d9d7d1;
   --fade: #161513;
   --muted: #aaa8a1;
@@ -35,7 +41,7 @@ body {
 }
 
 .page {
-  max-inline-size: 34rem;
+  max-inline-size: 37rem;
   margin-inline: auto;
   padding: clamp(2.5rem, 6vw, 4.25rem) 1.25rem 4rem;
 }
@@ -96,8 +102,17 @@ h1 {
   font-weight: 500;
 }
 
+.content-card {
+  margin-block-start: 2rem;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  border: 1px solid var(--card-border);
+  border-radius: .75rem;
+  background-color: var(--card);
+  box-shadow: var(--card-shadow);
+}
+
 .intro {
-  margin: 2rem 0 0;
+  margin: 0;
 }
 
 .bio {
@@ -169,6 +184,13 @@ h1 {
     transition:
       background-color var(--theme-transition),
       color var(--theme-transition);
+  }
+
+  .content-card {
+    transition:
+      background-color var(--theme-transition),
+      border-color var(--theme-transition),
+      box-shadow var(--theme-transition);
   }
 
   .theme-toggle,
