@@ -286,3 +286,82 @@ h1 {
   inline-size: 1rem;
   block-size: 1rem;
 }
+
+.hover-icons,
+.travel-plane {
+  display: none;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hover-pop,
+  .traveling {
+    position: relative;
+    white-space: nowrap;
+    text-decoration: underline dotted var(--rule);
+    text-underline-offset: .2em;
+  }
+
+  .hover-icons {
+    position: absolute;
+    inset-block-end: 100%;
+    inset-inline-start: 50%;
+    display: flex;
+    gap: .275rem;
+    translate: -50% 0;
+    pointer-events: none;
+    font-size: .875rem;
+    line-height: 1;
+  }
+
+  .hover-icons > span {
+    opacity: 0;
+    transform: translateY(.3rem) scale(.8);
+    transition: opacity 160ms ease, transform 220ms ease-out;
+  }
+
+  .hover-pop:hover .hover-icons > span {
+    opacity: 1;
+    transform: translateY(-.3rem) scale(1);
+  }
+
+  .hover-pop-below .hover-icons {
+    inset-block: 100% auto;
+  }
+
+  .hover-pop-below .hover-icons > span {
+    transform: translateY(-.2rem) scale(.8);
+  }
+
+  .hover-pop-below:hover .hover-icons > span {
+    transform: translateY(.25rem) scale(1);
+  }
+
+  .hover-pop:hover .hover-icons > :nth-child(2) {
+    transition-delay: 55ms;
+  }
+
+  .hover-pop:hover .hover-icons > :nth-child(3) {
+    transition-delay: 110ms;
+  }
+
+  .travel-plane {
+    display: block;
+    position: absolute;
+    inset-block-end: calc(100% + .25rem);
+    inset-inline-start: 0;
+    opacity: 0;
+    pointer-events: none;
+    font-size: .875rem;
+    line-height: 1;
+  }
+
+  .traveling:hover .travel-plane {
+    animation: travel-flyby 720ms ease-in-out;
+  }
+
+  @keyframes travel-flyby {
+    from { transform: translateX(-.5rem); }
+    20%, 75% { opacity: 1; }
+    to { transform: translateX(4rem); }
+  }
+}
